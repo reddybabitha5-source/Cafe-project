@@ -3,6 +3,9 @@
 ## 🍰 About
 CafeHub is a simple and user-friendly online cafe website where customers can explore the menu, log in, and order their favorite food online.
 
+## 🌐 Live Website
+☕ [Visit CafeHub Website](https://cafe-0ztu.onrender.com/)
+
 ## ✨ Features
 - Browse Food Menu
 - Customer Login
@@ -14,6 +17,7 @@ CafeHub is a simple and user-friendly online cafe website where customers can ex
 - HTML
 - CSS
 - JavaScript
+
 
 ## 📂 Project Structure
 - `app.py` – Backend
